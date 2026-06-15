@@ -7,7 +7,8 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "deploy": "ng build && npx gh-pages -d dist/cars-showcase"
   },
   "private": true,
   "dependencies": {
@@ -31,6 +32,7 @@
     "tailwindcss": "^4.0.0",
     "postcss": "^8.4.0",
     "autoprefixer": "^10.4.0",
-    "typescript": "^5.4.0"
+    "typescript": "^5.4.0",
+    "gh-pages": "^6.0.0"
   }
 }

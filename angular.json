@@ -31,7 +31,8 @@
             "styles": [
               "src/styles.scss"
             ],
-            "scripts": []
+            "scripts": [],
+            "baseHref": "/cars-showcase-angular/"
           },
           "configurations": {
             "production": {
